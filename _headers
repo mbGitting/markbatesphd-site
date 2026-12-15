@@ -1,0 +1,14 @@
+# Cloudflare Pages headers for every page
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Frame-Options: SAMEORIGIN
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+# Keep the Camino Collaborations draft out of search engines until approved.
+# Delete these two lines (and the noindex tag in camino.html) at launch.
+/camino*
+  X-Robots-Tag: noindex
+
+/img/*
+  Cache-Control: public, max-age=604800

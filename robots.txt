@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://markbatesphd.com/sitemap.xml
